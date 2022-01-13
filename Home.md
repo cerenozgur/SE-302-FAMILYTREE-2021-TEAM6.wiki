@@ -6,7 +6,7 @@ This desktop application is a family tree application which is designed to provi
 //setup file will be added here.
 
 ## Help File
-https://drive.google.com/file/d/1OuaRG9Me7iSfY2dkcI5GFOqLhfCV5YoB/view?usp=sharing
+https://docs.google.com/document/d/1FJLnzc04kt4tZMnf6mFRv8xhgp_fsCTFUKB9jA9afh0/edit?usp=sharing
 
 ## Documents
 ### Software Requirements Specification

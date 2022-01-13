@@ -3,7 +3,7 @@
 This desktop application is a family tree application which is designed to provide help for those who want to create a family tree, keep it and look at it later. This family tree application will be able to create a new family tree from scratch and view the family tree which have been saved. The system will provide search option and family relationships can be listed with the search option. Users will be able to easily access their own family trees with this project.
 
 ## Release
-//setup file will be added here.
+https://drive.google.com/file/d/1cHH2k6ARNwdHLsTah1lQqC-l6BJ90wG9/view?usp=sharing
 
 ## Help File
 https://docs.google.com/document/d/1FJLnzc04kt4tZMnf6mFRv8xhgp_fsCTFUKB9jA9afh0/edit?usp=sharing

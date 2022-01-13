@@ -5,6 +5,9 @@ This desktop application is a family tree application which is designed to provi
 ## Release
 //setup file will be added here.
 
+## Help File
+https://drive.google.com/file/d/1OuaRG9Me7iSfY2dkcI5GFOqLhfCV5YoB/view?usp=sharing
+
 ## Documents
 ### Software Requirements Specification
 https://drive.google.com/file/d/1fl_IWbw8-naSAb5pfX08LWxQxgeLytwr/view?usp=sharing
